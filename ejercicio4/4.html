@@ -1,1 +1,50 @@
-<!-- Vuestra solución aquí -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book - Tu librería online</title>
+</head>
+<body>
+    <header>
+        <h1>BookHaven</h1>
+    </header>
+    <section class="hero" aria-label="Novedades destacadas">
+        <h2>Lecturas imprescindibles</h2>
+        <button onclick="location.href='/ofertas'">Ver novedades</button>
+    </section>
+    <main>
+        <section aria-labelledby="featuredBooks">
+            <h2 id="featuredBooks">Libros destacados</h2>
+            <article class="productCard" tabindex="0" role="link" aria-label="El misterio del bosque por 18€">
+                <a href="/book1">
+                    <img src="book1.jpg" alt="Portada del libro El misterio del bosque">
+                    <h3>El misterio del bosque</h3>
+                    <p>18€</p>
+                    <button>Comprar</button>
+                </a>
+            </article>
+            <article class="productCard" tabindex="0" role="link" aria-label="Aventuras en el espacio por 22€">
+                <a href="/book2">
+                    <img src="book2.jpg" alt="Portada del libro Aventuras en el espacio">
+                    <h3>Aventuras en el espacio</h3>
+                    <p>22€</p>
+                    <span><a href="/book2">Más info</a></span>
+                </a>
+            </article>
+        </section>
+        <section>
+            <h2>Newsletter</h2>
+            <form onsubmit="alert('Suscrito!'); return false;">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="Tu email" required>
+                <button type="submit">Suscribirse</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 BookHaven</p>
+        <a href="/privacy">Política de privacidad</a>
+    </footer>
+</body>
+</html>

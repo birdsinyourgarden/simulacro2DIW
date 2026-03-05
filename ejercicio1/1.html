@@ -3,9 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="1.css">
     <title>Ejercicio 1</title>
 </head>
+
 <body>
-    
+    <div class="formWrapper">
+        <h1 class="formTitle">Formulario de registro</h1>
+        <form class="registrationForm">
+            <div class="formGroup">
+                <label class="formLabel" for="nombre">Nombre:</label>
+                <input class="formInput" type="text" id="nombre" name="nombre">
+            </div>
+            <div class="formGroup">
+                <label class="formLabel" for="apellidos">Apellidos:</label>
+                <input class="formInput" type="text" id="apellidos" name="apellidos">
+            </div>
+            <div class="formGroup formGroupInline">
+                <span class="formLabel">Sexo:</span>
+                <label class="radioLabel">
+                    <input class="radioInput" type="radio" name="sexo" value="hombre">
+                    hombre
+                </label>
+                <label class="radioLabel">
+                    <input class="radioInput" type="radio" name="sexo" value="mujer">
+                    mujer
+                </label>
+            </div>
+            <div class="formGroup">
+                <label class="formLabel" for="correo">Correo:</label>
+                <input class="formInput" type="email" id="correo" name="correo">
+            </div>
+            <div class="checkboxGroup">
+                <label class="checkboxLabel">
+                    <input class="checkboxInput" type="checkbox" name="novedades" checked>
+                    Deseo recibir información sobre novedades y ofertas
+                </label>
+            </div>
+            <div class="checkboxGroup">
+                <label class="checkboxLabel">
+                    <input class="checkboxInput" type="checkbox" name="condiciones">
+                    Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre protección
+                    de datos
+                </label>
+            </div>
+            <div class="formGroup">
+                <button class="submitButton" type="submit">Enviar</button>
+            </div>
+        </form>
+    </div>
 </body>
 </html>
